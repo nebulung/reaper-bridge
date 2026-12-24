@@ -1,0 +1,4 @@
+# Bridge working folders, created at runtime beside reaper_bridge.lua
+bridge/
+# Command files written by the assistant
+commands/
